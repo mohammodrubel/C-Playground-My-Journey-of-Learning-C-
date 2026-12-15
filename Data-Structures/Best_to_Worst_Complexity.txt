@@ -1,0 +1,37 @@
+N = 1000
+
+constant:    O(1) => এইটা কিন্তু এন এর উপরে ডিপেন্ড করছে না 
+Linear:     O(N) => যদি এন এর মান ১০০০ হয় তাহলে অপারেশন চলবে ১০০০
+Logaritmic : O(lonN) => যদি ইনপুটে ১০০০ পর্জন্ত থাকে তাহলে ১০ বার অপারেশন চলবে
+Square Root : O(sqrt(N)) =>  যদি ইনপুট ১০০০ থাকে তাহলে ৩২ বার অপারেশন চলবে 
+quadratic: O(N*N) => যদি ইনপুতট এক হাজার হয় অপারেশন চলবে  1000000 বার 
+Linearithmic ; O(NlogN) যদি ইনপুট ১০০০ হয় অপারেশন চলবে ১০০০০
+
+
+constant:    O(1)
+Logaritmic : O(lonN)
+Square Root : O(sqrt(N))
+Linear:     O(N)
+Linearithmic ; O(NlogN)
+quadratic: O(N*N)
+
+
+
+
+
+
+
+==================== 1 =========================
+constant:    O(1)
+int main(){
+    cout << "Hello world";
+}
+
+====================== 2 ==========================
+Linear:    O(N)
+এইটা ডিপেন্ড করে আবার কতো বড় ডাটা ইনপুট নিচ্ছি তার উপরে
+
+int main(){
+    cout << "Hello world";
+    return 0;
+}
