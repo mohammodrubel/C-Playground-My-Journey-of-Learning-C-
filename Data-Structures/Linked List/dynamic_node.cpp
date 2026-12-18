@@ -16,14 +16,16 @@ public:
 
 int main()
 {
-    Node a(10), b(20), c(30);
+    Node* head = new Node(10);
+    Node* a = new Node(20);
+    Node* b = new Node(30);
 
-    a.next = &b;
-    b.next = &c;
+    head->next = a;
+    a->next = b; // a এর সাথে b connect করলাম
 
-    // cout << a.val << " " << b.val << " " << c.val << endl;
-    cout << a.val << endl;
-    cout << a.next->val << endl;
+    cout << head->val << endl;
+    cout << head->next->val << endl;
+    cout << head->next->next->val << endl;
 
     return 0;
 }
