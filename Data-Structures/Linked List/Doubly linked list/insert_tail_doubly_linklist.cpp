@@ -40,11 +40,11 @@ void print_backword(Node* tail) {
 void insert_at_tail(Node* &head, Node* &tail, int val) {
     Node* newnode = new Node(val);
 
-    // if (head == NULL) {
-    //     head = newnode;
-    //     tail = newnode;
-    //     return;
-    // }
+    if (head == NULL) {
+        head = newnode;
+        tail = newnode;
+        return;
+    }
 
     tail->next = newnode;
     newnode->prev = tail;
